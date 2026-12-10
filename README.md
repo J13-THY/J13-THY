@@ -59,10 +59,10 @@ public:
 
 ## What I work on
 
-- **Software engineering:** C/C++, object-oriented programming, data structures, algorithms, and web applications.
-- **Networking:** TCP/IP, IP addressing, routing, switching, VLANs, and troubleshooting.
-- **Cybersecurity:** network and endpoint security, defensive practices, and secure system design.
-- **AI systems:** practical integrations, intelligent applications, and automation.
+- **Software engineering:** C/C++, object-oriented programming, data structures, algorithms and web applications.
+- **Networking:** TCP/IP, IP addressing, routing, switching, VLANs and troubleshooting.
+- **Cybersecurity:** network and endpoint security, defensive practices and secure system design.
+- **AI systems:** practical integrations, intelligent applications and automation.
 
 ## Currently learning
 
@@ -82,7 +82,7 @@ IDEA → RESEARCH → DESIGN → BUILD → TEST → SECURE → DEPLOY
 
 > **Build it. Understand it. Break it. Secure it. Improve it.**
 
-I want to understand not only how technology is used, but why it works, how its parts communicate, where it can fail, and how it can be made better.
+I want to understand not only how technology is used, but why it works, how its parts communicate, where it can fail and how it can be made better.
 
 ## GitHub activity
 
